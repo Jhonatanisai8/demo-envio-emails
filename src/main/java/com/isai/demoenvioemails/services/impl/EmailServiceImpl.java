@@ -12,7 +12,6 @@ import org.thymeleaf.TemplateEngine;
 import org.thymeleaf.context.Context;
 
 @Service
-@L4J
 public class EmailServiceImpl implements IEmailService {
 
   private final JavaMailSender mailSender;
