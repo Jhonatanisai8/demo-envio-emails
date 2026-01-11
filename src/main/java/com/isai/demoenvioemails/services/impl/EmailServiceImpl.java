@@ -38,6 +38,7 @@ public class EmailServiceImpl implements IEmailService {
       String contenidoHTML = templateEngine.process("email", context);
       helper.setText(contenidoHTML, true);
       javaMailSender.send(message);
+      logger.info("Correo Enviado ");
     } catch (Exception e) {
       logger.error("Error en EmailServiceImpl: " + e.getMessage());
     }
